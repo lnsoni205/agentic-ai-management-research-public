@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this research archive, please cite the specific version archived on Zenodo once a DOI is available."
+title: "Agentic AI in Management and Organizations: Public Research Archive"
+authors:
+  - family-names: Soni
+    given-names: "L. N."
+date-released: 2026-12-03
+version: 0.1.0
+repository-code: "https://github.com/lnsoni205/agentic-ai-management-research-public"

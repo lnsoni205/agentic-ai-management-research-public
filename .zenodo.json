@@ -1,0 +1,21 @@
+{
+  "title": "Agentic AI in Management and Organizations: Public Research Archive",
+  "upload_type": "other",
+  "description": "A preliminary public archive containing project description, research status, and a protocol template for research on agentic AI in management and organizations. This version does not contain a final screened corpus, empirical results, or a journal-ready manuscript. The research question and method remain provisional pending a novelty assessment.",
+  "creators": [
+    {
+      "name": "Soni, L. N.",
+      "affiliation": "Department of Computer Science and Engineering, AKS University, Satna, Madhya Pradesh, India"
+    }
+  ],
+  "keywords": [
+    "agentic AI",
+    "AI agents",
+    "management",
+    "organizations",
+    "research protocol",
+    "human oversight",
+    "organizational governance"
+  ],
+  "version": "0.1.0"
+}
