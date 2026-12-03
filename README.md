@@ -2,6 +2,12 @@
 
 Public companion repository for reproducibility materials associated with research on agentic AI in management and organizations.
 
+## Published archive DOI
+
+**Version 0.1.0 DOI:** [10.5281/zenodo.24791363](https://doi.org/10.5281/zenodo.24791363)
+
+This DOI identifies the preliminary public research archive (Version 0.1.0), not a completed systematic review, final research dataset, empirical study, or journal publication.
+
 ## Current status
 
 **Protocol and archive preparation only. No final research dataset, analysis results, or journal-ready manuscript are deposited here.**
@@ -34,10 +40,6 @@ The exact research question, title, and method remain provisional pending a comp
 ## Reproducibility and integrity
 
 Bibliographic discovery records are not equivalent to a final screened evidence corpus. Search pilots must not be described as exhaustive. Bibliometric metadata cannot establish causal organizational effects. Every reported count, figure, and reference must be traceable to a documented source and analysis step.
-
-## Zenodo
-
-A DOI will be added only after Zenodo successfully archives a tagged GitHub release and the DOI is verified to resolve to the deposited version.
 
 ## Author
 
